@@ -36,12 +36,10 @@ Contents:
 
 ## Architecture
 
-```
-+---------------------------+     extract-files.sh /      +------------------------------+
-| stock ROM or device (adb) | --> setup-makefiles.sh  --> | vendor/samsung/milletwifi    |
-| (Samsung blobs)           |     (this repository)       | BoardConfigVendor.mk,        |
-+---------------------------+                            | milletwifi-vendor.mk, blobs  |
-                                                           +------------------------------+
+```mermaid
+flowchart LR
+    SRC["stock ROM or device (adb)<br/>Samsung blobs"] --> EX["extract-files.sh / setup-makefiles.sh<br/>(this repository)"]
+    EX --> OUT["vendor/samsung/milletwifi<br/>BoardConfigVendor.mk,<br/>milletwifi-vendor.mk, blobs"]
 ```
 
 ## Devices
